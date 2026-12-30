@@ -151,7 +151,7 @@ Seventh month 4th. The Asiatic cholera has been in our city about two weeks.
 Some appear to feel alarm, and fear it may spread; but it has visited so many places,
 in the villages particularly along or near water courses,
 that but few comparatively are leaving the city on account of it.
-The instances of persons dying with but few hours illness,
+The instances of persons dying with but few hours`' illness,
 and of course with little warning, are indeed fearful, and, at times,
 bring sensations of awfulness over the mind.
 
@@ -214,7 +214,8 @@ and then falling in with something that will grieve the Holy Spirit,
 and wound their own souls; and when once wounded, they may never recover,
 but go halting all their days.
 Very many are ashamed of the simplicity of the cross.
-Some who may be pretty stayed among their friends at home,
+// lint-disable obsolete-spellings "staid"
+Some who may be pretty staid among their friends at home,
 and yet not very firm against the current of fashion, and libertinism,
 may be thus drawn into it; and at such places,
 lay aside the Quaker character and manners, almost altogether;
@@ -318,7 +319,7 @@ in the love of the gospel, for their strength and encouragement.
 
 15th. Went with my dear wife to Salem Select Quarterly Meeting, held at Woodbury;
 which is in a very reduced state.
-Several of the members were absent today, occasioned by the death of Mary Shepard,
+Several of the members were absent today, occasioned by the death of Mary Sheppard,
 of Greenwich, who had been but a few years acknowledged as a minister,
 and was well esteemed by those who were acquainted with her, in the exercise of her gift.
 Our condition as a religious body calls for deep indwelling with the Master,
@@ -427,7 +428,7 @@ and inciting them to repentance and the forsaking of sin.
 To those who receive Him, he will give power to become the sons of God;
 their sins being forgiven and washed away,
 for the sake of that most satisfactory sacrifice, which he offered of Himself,
-without the gates Jerusalem.
+without the gates of Jerusalem.
 As they follow him faithfully, bearing the daily cross, and despising the shame,
 they will be made partakers of the Divine nature; putting on the Lord Jesus Christ,
 and no longer making provision for the lusts of the flesh;
@@ -440,7 +441,7 @@ near the head of the Schuylkill River, about ninety-one miles from the city,
 which we reached about one o`'clock; dined there, and took stage for Danville,
 on the north branch of the Susquehanna, about thirty-six miles from this place.
 The road crosses several mountainous ridges, very much through a coal and woody country,
-from the mines in which, thousand of tons of the former,
+from the mines in which, thousands of tons of the former,
 are sent annually to Philadelphia.
 We got into Danville about twelve o`'clock at night, and being fatigued,
 we soon retired to bed.
@@ -611,7 +612,7 @@ also to warn some against supporting any cause that is adverse to the cause of C
 and which He raised Friends up to support;
 or to attempt to support his cause in an unchristian spirit; either of which,
 will create disunity.
-The time is coming when all will he judged,
+The time is coming when all will be judged,
 and no party combination can come between such, and Him who searches the heart,
 and shows unto man what his thoughts are;
 and will reward every man according to his deeds.
